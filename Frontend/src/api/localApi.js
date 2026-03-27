@@ -1,7 +1,8 @@
+
 import axios from 'axios';
 
 const localApi = axios.create({
-    baseURL: 'http://localhost:5000', 
+    baseURL: 'https://prodesk-it-week-11.onrender.com', 
 });
 
 export default localApi;
